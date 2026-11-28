@@ -1,0 +1,2 @@
+Task,Comparison,Difference,DeltaAUPRC_Original,BootstrapMedianDelta,CI95_Lower,CI95_Upper,FractionPositive,BootstrapReplicates
+Bcell489023,genuine minus alternative 9,0.023771124816785782,0.023771124816785782,0.022718064595017073,-0.0025623889074068624,0.04853673828530704,0.958,1000

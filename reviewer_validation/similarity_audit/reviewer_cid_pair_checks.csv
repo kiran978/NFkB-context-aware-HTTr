@@ -1,0 +1,7 @@
+CID_A,CID_B,Task,PairwiseTanimoto,SameMurcko,Validation,FoldA,FoldB,SeparatedIntoDifferentFolds
+24856284,24978754,Bcell489023,0.85483871,False,Illustrative_reconstructed_scaffold_only,3,5,True
+24856284,24978754,Bcell489023,0.85483871,False,Independent_nested_similarity_blocked,1,1,False
+24856284,24978754,TNFa489022,0.85483871,False,Illustrative_reconstructed_scaffold_only,3,3,False
+24856284,24978754,TNFa489022,0.85483871,False,Independent_nested_similarity_blocked,4,4,False
+2211281,2279440,TNFa2337,0.980769231,False,Illustrative_reconstructed_scaffold_only,5,5,False
+2211281,2279440,TNFa2337,0.980769231,False,Independent_nested_similarity_blocked,2,2,False

@@ -1,0 +1,7 @@
+Task,Validation,NTestPredictions,NearestTrainMedian,NearestTrainIQR25,NearestTrainIQR75,NearestTrainP95,NearestTrainMin,NearestTrainMax,NAtOrAbove085,NAtOrAbove095,PercentAtOrAbove085
+Bcell489023,Illustrative_reconstructed_scaffold_only,469,0.396552,0.295455,0.596774,0.766993,0.142857,0.9,9,0,1.919
+Bcell489023,Independent_nested_similarity_blocked,469,0.390625,0.295082,0.596774,0.75,0.142857,0.846154,0,0,0.0
+TNFa489022,Illustrative_reconstructed_scaffold_only,469,0.4,0.298246,0.61194,0.757887,0.142857,0.9,7,0,1.493
+TNFa489022,Independent_nested_similarity_blocked,469,0.4,0.294118,0.589286,0.727273,0.142857,0.846154,0,0,0.0
+TNFa2337,Illustrative_reconstructed_scaffold_only,283,0.59322,0.345491,0.714286,0.813453,0.149425,1.0,4,4,1.413
+TNFa2337,Independent_nested_similarity_blocked,283,0.583333,0.337933,0.7,0.813238,0.149425,0.842105,0,0,0.0
